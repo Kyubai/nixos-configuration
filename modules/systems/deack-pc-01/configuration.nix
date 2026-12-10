@@ -131,6 +131,11 @@
       ];
     };
 
+    swapDevices = [{
+      device = "/swapfile";
+      size = 32768;
+    }];
+
     system.stateVersion = "23.11";
   };
 }
